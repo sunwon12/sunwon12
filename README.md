@@ -11,7 +11,6 @@ AI가 매번 다르게 일해도 결과가 같도록 기준과 절차를 만들�
 **팀 밖에서**
 
 - [vibe-coding-curriculum](https://github.com/sunwon12/vibe-coding-curriculum): 비개발자 7명에게 AI 업무 자동화를 가르친 커리큘럼. 레포를 AI에게 열어 주면 AI가 코치가 되어 진도를 확인하고 실습을 이끈다.
-- [mimesis](https://github.com/sunwon12/mimesis): 거장의 사고방식을 Claude Code 스킬로 옮겨, 일이나 글이 막힐 때 불러 쓰는 개인 저장소.
 
 **오픈소스 기여**
 
